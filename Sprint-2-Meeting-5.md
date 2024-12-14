@@ -1,4 +1,4 @@
-# 2024-11-23
+# 2024-11-26
 
 - [x] Miah Mason
 - [x] Maddie Luth
@@ -9,7 +9,7 @@
 
 ## Actions
 
-1. Changed food database to an better one to implement
+1. Discussed changed food database to an better one to implement
 2. Discussed plans to do for Thanksgiving break and the weeks after
 
 ## Information
