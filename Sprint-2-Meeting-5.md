@@ -15,6 +15,7 @@
 ## Information
 
 - Finalized what features we would be using for the backend.
+- CI/CD pipeline working.
 
 ## Impediments
-- None
+- Alerts page update issue.
