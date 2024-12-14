@@ -1,20 +1,20 @@
 Issues
 1. Settings page creation
-[x] Miah
+- Miah
 2. Registration Page
-[x] Charlie
+- Charlie
 3. Blood Glucose Log
-[x] Ashley
+- Ashley
 4. alerts page creation
-[x] Maddie
+- Maddie
 5. Insulin Dose Calculator Logic
-[x] Emily
+- Emily
 6. Profile management page creation
-[x] Miah
+- Miah
 7. Basic homepage creation
-[x] Charlie
+- Charlie
 8. Login page
-[x] Shane
+- Shane
 
 --------------------------------
 Meeting plans
